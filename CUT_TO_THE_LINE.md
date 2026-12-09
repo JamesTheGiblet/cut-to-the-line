@@ -131,7 +131,7 @@ At each inspection, rerun the tests and record the result. A C0 project can skip
 
 ## 8. Engineering plan
 
-Copy this form for each build.
+Copy this form for each build, or start from [templates/engineering-plan.md](templates/engineering-plan.md).
 
 | Field | Entry |
 | --- | --- |
